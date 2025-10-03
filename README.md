@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # dronacharya
 
 A new Flutter project.
@@ -14,3 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# NewsBloom
+this is flutter based new application. In newsbloom user can read news category wise and user can read in details with very good ui without any signup or login
+>>>>>>> 238fd6aa54b41b82147ad330ebd959d5b68f4d5a
