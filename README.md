@@ -1,21 +1,27 @@
-<<<<<<< HEAD
-# dronacharya
+# 🌸 NewsBloom
 
-A new Flutter project.
+NewsBloom is a modern, user-friendly news application that delivers the latest headlines and trending stories from around the world. With a clean interface and smooth performance, it helps you stay informed on technology, business, sports, entertainment, health, and more. 
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features.  
+- 🌍 **Category-wise News** – Browse articles by Business, Sports, Tech, Health, and more.  
 
-A few resources to get you started if this is your first Flutter project:
+- 📰 **Detailed Articles** – Read full stories with rich formatting.  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 🎨 **Modern UI/UX** – Minimal, clean, and responsive design.  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# NewsBloom
-this is flutter based new application. In newsbloom user can read news category wise and user can read in details with very good ui without any signup or login
->>>>>>> 238fd6aa54b41b82147ad330ebd959d5b68f4d5a
+
+---
+
+## 🚀 Tech Stack
+- **Frontend:** Flutter 
+- **API:** News API 
+
+---
+
+## ⚙️ Installation
+1. Clone the repository:  
+   ```bash
+   git clone https://github.com/your-username/newsbloom.git
+   cd newsbloom
