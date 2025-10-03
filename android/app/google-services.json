@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "327594824949",
+    "firebase_url": "https://dronachrya-c522f-default-rtdb.firebaseio.com",
+    "project_id": "dronachrya-c522f",
+    "storage_bucket": "dronachrya-c522f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327594824949:android:dfedd8dd19491719c821bc",
+        "android_client_info": {
+          "package_name": "com.example.dronacharya"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "327594824949-9a4iggoqhp8msgivpohnv612bq93vvgc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dronacharya",
+            "certificate_hash": "c65c41cbba2eebe81c71ffbd7591b83cb9ebec71"
+          }
+        },
+        {
+          "client_id": "327594824949-j1m9d3jtda5rc1sm04ch04pfgthcd286.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaSPRXN4eDqMk2u-BgX3z7GskRlPWqGQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "327594824949-j1m9d3jtda5rc1sm04ch04pfgthcd286.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "327594824949-k459ppcbb5tuq8uda9tlo637fv6co8si.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "y"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
